@@ -1,0 +1,42 @@
+h1::first-letter{
+    background-color: red;
+
+}
+div::first-line{
+    background-color: blueviolet;
+}
+p::after{
+    content:"hello after selector";
+    content:"😊😊😊";
+    content:url("https://www.deccanchronicle.com/h-upload/2024/10/13/1851465-rajinikanth.webp");
+    content: "tata bye bye";
+}
+p::before{
+    content:"❤️❤️❤️❤️❤️";
+    /* content:url("https://www.deccanchronicle.com/h-upload/2024/10/13/1851465-rajinikanth.webp");
+    content: "tata bye bye"; */
+}
+
+ol>li::marker{
+    content:"🎶";
+}
+ol>li+li::marker{
+    content:"❤️";
+}
+ol>li+li+li::marker{
+    content:"😁";
+}
+ol>li+li+li+li::marker{
+    content:"👌";
+}
+ol>li+li+li+li+li::marker{
+    content:"🤞";
+}
+input::placeholder{
+    color: red;
+    background-color: aqua;
+}
+p::selection{
+    color: red;
+    background-color: aqua;
+}

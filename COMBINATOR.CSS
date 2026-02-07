@@ -1,0 +1,27 @@
+/* descendent sector */
+div h1{
+    background-color: red;
+}
+
+/* chlid selection */
+div>h1{
+    background-color: aqua;
+}
+/* adjacent sibling selection */
+div>h1+h2{
+    background-color: blue;
+}
+/* general sibling selcttion*/
+div>h1~h2{
+    background-color: brown;
+} 
+
+ol>li{
+    background-color: red;
+}
+ol>li+li{
+    background-color: blueviolet;
+}
+ol>li+li+li{
+    background-color: pink;
+}
